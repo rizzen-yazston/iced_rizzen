@@ -1,0 +1,33 @@
+# This file is part of `iced_rizzen` project. For the terms of use, please see the file
+# called `LICENSE-BSD-3-Clause` at the top level of the `iced_rizzen` project's Git repository.
+
+[package]
+name = "iced_rizzen"
+version = "0.14.0"
+authors = ["Rizzen Yazston"]
+edition = "2024"
+rust-version = "1.87.0"
+description = "Extra widgets for official releases of iced GUI library."
+license = "BSD-3-Clause"
+readme = "README.asciidoc"
+repository = "https://github.com/rizzen-yazston/iced_rizzen"
+keywords = ["gui", "ui", "graphics", "interface", "widgets"]
+categories = ["gui"]
+
+[features]
+# Specify any crate feature defaults here.
+default = []
+
+[dependencies]
+iced_widget = { version = "0.14.0" }
+#iced_runtime = { version = "0.14.0" }
+
+[patch.crates-io]
+#iced_widget = { git = "https://github.com/rizzen-yazston/iced.git", branch = "scrollable" }
+#iced_widget = { path = "../contributor/iced/widget" }
+
+# Optional dependencies
+# none
+
+# Testing dependencies
+# None

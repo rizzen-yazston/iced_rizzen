@@ -1,0 +1,12 @@
+= Changelog
+Rizzen Yazston
+
+== iced_rizzen 0.14.0 (2026-01-03)
+
+* The `iced_rizzen` project's Git repository initialised with license, changelog, README, `Cargo.toml` and `.gitignore`.
+
+* Copied module `cellgrid` from `iced_experimental` crate.
+
+* Version is set to match the release version of `iced`.
+
+* Updated dependencies to use `iced 0.14.0` release, and resolved any API breaking changes.
